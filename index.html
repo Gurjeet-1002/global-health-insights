@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Health Insights</title>
+    <meta name="description" content="An interactive dashboard of cases, deaths, mortality and infection rates across seven countries. Built with Python (pandas) and JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grid-bg" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="brand" href="#"><span class="dot"></span> Global Health Insights</a>
+      <nav>
+        <a href="#search">Search</a>
+        <a href="#top3">Top 3</a>
+        <a href="#charts">Charts</a>
+        <a href="#table">Data</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <p class="eyebrow mono">&gt; python3 analysis.py <span class="cursor"></span></p>
+        <h1>How hard did the pandemic hit, <span class="accent">country by country?</span></h1>
+        <p class="lede">
+          Cases, deaths, and two rates that tell the story: how deadly it was (<b>mortality rate</b>) and how far it spread
+          (<b>infection rate</b>), for seven countries.
+        </p>
+        <div class="stats" id="stats"></div>
+      </section>
+
+      <!-- Search -->
+      <section id="search" class="panel">
+        <div class="panel-head">
+          <h2><span class="num mono">01</span> Look up a country</h2>
+          <p class="muted">Type a name, or pick one below.</p>
+        </div>
+        <div class="search-row">
+          <input id="search-input" type="text" placeholder="Search for a country…" autocomplete="off" list="country-list" />
+          <datalist id="country-list"></datalist>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div id="country-card" class="country-card"></div>
+      </section>
+
+      <!-- Top 3 -->
+      <section id="top3" class="panel">
+        <div class="panel-head">
+          <h2><span class="num mono">02</span> Top 3 by mortality rate</h2>
+          <p class="muted">Where a case was most likely to be fatal.</p>
+        </div>
+        <div class="podium" id="podium"></div>
+      </section>
+
+      <!-- Charts -->
+      <section id="charts" class="panel">
+        <div class="panel-head">
+          <h2><span class="num mono">03</span> The picture</h2>
+          <div class="toggle" role="tablist">
+            <button class="active" data-metric="mortalityRate">Mortality rate</button>
+            <button data-metric="infectionRate">Infection rate</button>
+          </div>
+        </div>
+        <div class="charts">
+          <div class="chart-card">
+            <h3 id="bars-title">Mortality rate (%)</h3>
+            <div id="bars" class="bars"></div>
+          </div>
+          <div class="chart-card">
+            <h3>Spread vs. severity</h3>
+            <p class="muted small">Each bubble is a country, sized by population. Hover for details.</p>
+            <div id="scatter" class="scatter"></div>
+          </div>
+          <div class="chart-card">
+            <h3>Share of total deaths</h3>
+            <div class="donut-wrap">
+              <svg id="donut" viewBox="0 0 200 200"></svg>
+              <ul id="legend" class="legend"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table -->
+      <section id="table" class="panel">
+        <div class="panel-head">
+          <h2><span class="num mono">04</span> All the data</h2>
+          <p class="muted">Click a column to sort.</p>
+        </div>
+        <div class="table-wrap">
+          <table id="data-table"></table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Built by <a href="https://github.com/Gurjeet-1002">Gurjeet Singh</a> · the analysis runs in Python with
+        <span class="mono">pandas</span> and <span class="mono">numpy</span>, the website is plain HTML, CSS and JavaScript.
+      </p>
+      <p class="muted small">Figures are approximate totals, for learning and illustration.</p>
+    </footer>
+
+    <div id="tooltip" class="tooltip" role="tooltip"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

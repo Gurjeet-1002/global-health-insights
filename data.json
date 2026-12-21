@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "countries": 7,
+    "totalCases": 282000000,
+    "totalDeaths": 2916000,
+    "totalPopulation": 2280000000,
+    "mortalityRate": 1.03,
+    "infectionRate": 12.37
+  },
+  "top3": [
+    "South Africa",
+    "Brazil",
+    "India"
+  ],
+  "countries": [
+    {
+      "country": "India",
+      "cases": 44000000,
+      "deaths": 530000,
+      "population": 1400000000,
+      "mortalityRate": 1.2,
+      "infectionRate": 3.14,
+      "mortalityRank": 3,
+      "infectionRank": 7
+    },
+    {
+      "country": "USA",
+      "cases": 103000000,
+      "deaths": 1120000,
+      "population": 331000000,
+      "mortalityRate": 1.09,
+      "infectionRate": 31.12,
+      "mortalityRank": 4,
+      "infectionRank": 3
+    },
+    {
+      "country": "Brazil",
+      "cases": 36000000,
+      "deaths": 700000,
+      "population": 214000000,
+      "mortalityRate": 1.94,
+      "infectionRate": 16.82,
+      "mortalityRank": 2,
+      "infectionRank": 5
+    },
+    {
+      "country": "UK",
+      "cases": 24000000,
+      "deaths": 220000,
+      "population": 67000000,
+      "mortalityRate": 0.92,
+      "infectionRate": 35.82,
+      "mortalityRank": 5,
+      "infectionRank": 2
+    },
+    {
+      "country": "Germany",
+      "cases": 38000000,
+      "deaths": 170000,
+      "population": 83000000,
+      "mortalityRate": 0.45,
+      "infectionRate": 45.78,
+      "mortalityRank": 6,
+      "infectionRank": 1
+    },
+    {
+      "country": "Japan",
+      "cases": 33000000,
+      "deaths": 74000,
+      "population": 125000000,
+      "mortalityRate": 0.22,
+      "infectionRate": 26.4,
+      "mortalityRank": 7,
+      "infectionRank": 4
+    },
+    {
+      "country": "South Africa",
+      "cases": 4000000,
+      "deaths": 102000,
+      "population": 60000000,
+      "mortalityRate": 2.55,
+      "infectionRate": 6.67,
+      "mortalityRank": 1,
+      "infectionRank": 6
+    }
+  ]
+}
